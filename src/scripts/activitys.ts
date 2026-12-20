@@ -181,6 +181,15 @@ const activitys: Activity[] = [
     plan: Plan.FindingRoommate,
   },
   {
+    name: '绒萌世界',
+    title: '双澜遗珠',
+    dateStart: new Date('2027-01-29T00:00:00+08:00'),
+    dateEnd: new Date('2027-01-31T00:00:00+08:00'),
+    province: '江苏',
+    city: '苏州',
+    address: '苏州金鸡湖凯宾斯基大酒店',
+  },
+  {
     name: '兽友汇',
     title: '明日计划',
     dateStart: new Date('2027-02-12T00:00:00+08:00'),
