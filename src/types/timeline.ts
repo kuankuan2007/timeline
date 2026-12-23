@@ -27,8 +27,8 @@ export enum Plan {
   Staff = 'staff',
 }
 export const roomStatueText: Record<Plan, string> = {
-  [Plan.FindingRoommate]: '寻找室友',
-  [Plan.FindingRoom]: '寻找房间',
+  [Plan.FindingRoommate]: '欢迎来拼房',
+  [Plan.FindingRoom]: '求房间收留',
   [Plan.Pending]: '待定',
   [Plan.WaitingTicketSales]: '等待开票',
   [Plan.Staff]: 'STAFF',
