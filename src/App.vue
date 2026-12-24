@@ -51,12 +51,10 @@
                 <span class="date">
                   <time :datetime="dateToString(activity.dateStart)">{{
                     dateToString(activity.dateStart)
-                  }}</time
-                  ><span class="gap"></span>至<span class="gap"></span
+                  }}</time><span class="gap"></span>至<span class="gap"></span
                   ><time :datetime="dateToString(activity.dateEnd)">{{
                     dateToString(activity.dateEnd)
-                  }}</time
-                  ><span class="gap"></span>({{ activity.duration() }}天)</span
+                  }}</time><span class="gap"></span>({{ activity.duration() }}天)</span
                 >
               </p>
               <address class="address-box">
